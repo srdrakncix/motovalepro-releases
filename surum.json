@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5",
+  "versionCode": 6,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/srdrakncix/motovalepro-releases/main/MotoValePro.apk",
-  "not": "Konum adresi duzeltme (account/location adaylari) + online durumu periyodik tazeleme + olu hub cagrilari kaldirildi"
+  "not": "Temiz Active: tek dogrulanmis workingStatus cagrisi + 401'de token tazele, konum/prob kapali (hiz limiti 1/sn)"
 }
