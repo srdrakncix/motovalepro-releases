@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.8",
+  "versionCode": 9,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/srdrakncix/motovalepro-releases/main/MotoValePro.apk",
-  "not": "token yenileme loglu + bekci acik (60sn TTL): kalanSn ve YENILE cevaplari loglaniyor"
+  "not": "token tanilama (omur+vawst loglu) + Active bir kez atilip HEMEN yenileniyor (keepalive kendi tokenini oldurmesin)"
 }
