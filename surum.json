@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.6",
+  "versionCode": 7,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/srdrakncix/motovalepro-releases/main/MotoValePro.apk",
-  "not": "Temiz Active: tek dogrulanmis workingStatus cagrisi + 401'de token tazele, konum/prob kapali (hiz limiti 1/sn)"
+  "not": "Token-yenileme bekcisi KAPALI (gecerli token'i bozup 60sn sonra 401 uretiyordu) + online sonucu her 60sn loglanir"
 }
