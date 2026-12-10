@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://raw.githubusercontent.com/srdrakncix/motovalepro-releases/main/MotoValePro.apk",
-  "not": "Nukleer siren uyarilari (is dustu / kapildi) + cikis butonu duzeltildi"
+  "not": "Tanilama loglari (MVP etiketi: baglanma/giris/kabul/kopma) + guncelleme kontrolu giris ekranina da eklendi"
 }
