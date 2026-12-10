@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.4",
   "apkUrl": "https://raw.githubusercontent.com/srdrakncix/motovalepro-releases/main/MotoValePro.apk",
-  "not": "Tanilama loglari (MVP etiketi: baglanma/giris/kabul/kopma) + guncelleme kontrolu giris ekranina da eklendi"
+  "not": "A yolu: online ol (workingStatus adaylari) + /api/locations konum + hub GetRequests/GetOpenTrip/GetActivesTrip cagrilari, hepsi MVP loguna"
 }
