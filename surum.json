@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.7",
+  "versionCode": 8,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/srdrakncix/motovalepro-releases/main/MotoValePro.apk",
-  "not": "Token-yenileme bekcisi KAPALI (gecerli token'i bozup 60sn sonra 401 uretiyordu) + online sonucu her 60sn loglanir"
+  "not": "token yenileme loglu + bekci acik (60sn TTL): kalanSn ve YENILE cevaplari loglaniyor"
 }
