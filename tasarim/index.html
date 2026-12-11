@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MotoValePro — Arayüz Tasarımları</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  :root{--page:#07090c;--chip:#11151b;--chipline:#232a33;--muted:#8A97A8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:#EAF0F7;font-family:'Inter',system-ui,sans-serif}
+  header{padding:34px 24px 10px;text-align:center}
+  header h1{margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700}
+  header h1 span{color:#16C79A}
+  header p{color:var(--muted);font-size:14px;margin:8px 0 0}
+  .galeri{display:flex;flex-wrap:wrap;gap:34px;justify-content:center;align-items:flex-start;padding:30px 20px 60px}
+  .kart{display:flex;flex-direction:column;align-items:center;gap:12px}
+  .etiket{font-size:13px;font-weight:600;color:#cfd3d7;background:var(--chip);border:1px solid var(--chipline);border-radius:20px;padding:6px 16px}
+  .telefon{width:390px;height:844px;border-radius:40px;overflow:hidden;border:10px solid #1b2129;box-shadow:0 20px 60px rgba(0,0,0,.6);flex-shrink:0}
+  .telefon>div{width:390px !important;height:824px !important}
+  footer{text-align:center;color:#5b6572;font-size:12px;padding:0 20px 40px;line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <h1>MotoVale<span>Pro</span> · Arayüz Tasarımları</h1>
+  <p>5 ekran · vale hızlı-kabul paneli · taslak tasarım</p>
+</header>
+
+<div class="galeri">
+
+  <!-- ======================= GİRİŞ ======================= -->
+  <div class="kart"><div class="etiket">1 · Giriş</div>
+  <div class="telefon">
+  <div style="width:390px;height:844px;box-sizing:border-box;background:#0E1621;color:#EAF0F7;padding:44px 28px;display:flex;flex-direction:column;gap:22px;font-family:'Inter',system-ui,sans-serif">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:40px">
+      <div style="width:62px;height:62px;border-radius:18px;background:#16C79A;display:flex;align-items:center;justify-content:center;font-size:30px">🛵</div>
+      <h1 style="margin:12px 0 0;font-size:30px;font-weight:800;letter-spacing:.5px">MotoVale<span style="color:#16C79A">Pro</span></h1>
+      <div style="color:#8A97A8;font-size:13px">vale paneli · hızlı kabul</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px">
+      <label style="font-size:13px;color:#8A97A8">Telefon numaran</label>
+      <input type="tel" value="+90 530 529 72 45" style="background:#172231;border:1px solid #243244;border-radius:14px;padding:16px;color:#EAF0F7;font-size:16px">
+      <button type="button" style="background:#172231;color:#EAF0F7;border:1px solid #243244;border-radius:14px;padding:15px;font-size:15px;font-weight:600;cursor:pointer">Kod Gönder</button>
+      <div style="font-size:12px;color:#16C79A">✓ Kod otomatik alınır — SMS beklemek yok.</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <label style="font-size:13px;color:#8A97A8">Doğrulama kodu</label>
+      <input maxlength="6" value="● ● ● ● ● ●" style="background:#172231;border:1px solid #243244;border-radius:14px;padding:16px;color:#EAF0F7;font-size:20px;letter-spacing:6px;text-align:center">
+    </div>
+    <button type="button" style="background:#16C79A;color:#05231B;border:none;border-radius:14px;padding:17px;font-size:16px;font-weight:800;cursor:pointer;margin-top:2px">Giriş Yap</button>
+    <div style="flex-grow:1"></div>
+    <div style="font-size:11px;color:#8A97A8;text-align:center;line-height:1.7">Kendi hesabın. Oturum cihazında saklanır, süresi dolunca otomatik yenilenir.</div>
+  </div>
+  </div></div>
+
+  <!-- ======================= ANA SAYFA ======================= -->
+  <div class="kart"><div class="etiket">2 · Ana Sayfa</div>
+  <div class="telefon">
+  <div style="width:390px;height:844px;box-sizing:border-box;background:#0E1621;color:#EAF0F7;display:flex;flex-direction:column;font-family:'Inter',system-ui,sans-serif">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 18px">
+      <div style="font-size:19px;font-weight:800">MotoVale<span style="color:#16C79A">Pro</span></div>
+      <div style="display:flex;align-items:center;gap:7px;background:#12231c;border:1px solid #1f5438;border-radius:20px;padding:6px 12px">
+        <span style="width:9px;height:9px;border-radius:50%;background:#16C79A"></span>
+        <span style="font-size:12px;color:#16C79A;font-weight:600">Çevrimiçi</span>
+      </div>
+    </div>
+    <div style="position:relative;flex-grow:1">
+      <div style="position:absolute;inset:0;background:#0b121b;display:flex;align-items:center;justify-content:center;color:#3c4a5c;font-size:13px">harita</div>
+      <div style="position:absolute;left:14px;right:14px;top:14px;background:#172231;border:1px solid #243244;border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(0,0,0,.4)">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+          <div style="display:flex;align-items:center;gap:8px"><span style="font-size:16px">⚡</span><span style="font-weight:800;font-size:15px">TURBO — oto kabul</span></div>
+          <div style="width:58px;height:32px;border-radius:20px;background:#16C79A;position:relative"><span style="position:absolute;top:3px;right:3px;width:26px;height:26px;border-radius:50%;background:#fff"></span></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:4px"><span style="color:#16C79A">⚡ ışık hızı</span><span style="color:#F2B14C">insan hızı 🚶</span></div>
+        <input type="range" min="0" max="3000" value="0" style="width:100%;accent-color:#16C79A">
+        <div style="font-size:12px;color:#8A97A8;margin-top:2px">kabul gecikmesi: <b style="color:#EAF0F7">0 ms</b> (anında)</div>
+      </div>
+      <div style="position:absolute;left:14px;right:14px;bottom:14px;background:#172231;border:1px solid #243244;border-radius:16px;padding:14px;display:flex;justify-content:space-between;align-items:center">
+        <div><div style="font-size:11px;color:#8A97A8">Bugün</div><div style="font-size:17px;font-weight:700">3 iş · 5.150₺</div></div>
+        <div style="text-align:right"><div style="font-size:11px;color:#8A97A8">Son kabul</div><div style="font-size:17px;font-weight:700;color:#16C79A">0.3 sn</div></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #243244;background:#0c131c">
+      <div style="padding:12px 0;text-align:center;color:#16C79A"><div style="font-size:18px">🏠</div><div style="font-size:11px;font-weight:600">Ana Sayfa</div></div>
+      <div style="padding:12px 0;text-align:center;color:#8A97A8"><div style="font-size:18px">📡</div><div style="font-size:11px">İstihbarat</div></div>
+      <div style="padding:12px 0;text-align:center;color:#8A97A8"><div style="font-size:18px">🧭</div><div style="font-size:11px">Aktif İş</div></div>
+      <div style="padding:12px 0;text-align:center;color:#8A97A8"><div style="font-size:18px">👤</div><div style="font-size:11px">Profil</div></div>
+    </div>
+  </div>
+  </div></div>
+
+  <!-- ======================= KONTROL ======================= -->
+  <div class="kart"><div class="etiket">3 · Kontrol</div>
+  <div class="telefon">
+  <div style="width:390px;height:844px;box-sizing:border-box;background:#0f1216;color:#e8eaed;padding:28px 22px;display:flex;flex-direction:column;gap:16px;font-family:'Inter',system-ui,sans-serif">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px">Kontrol</h1>
+      <div style="display:flex;align-items:center;gap:7px;background:#13231a;border:1px solid #1f5438;border-radius:20px;padding:6px 12px">
+        <span style="width:9px;height:9px;border-radius:50%;background:#6ad18a"></span>
+        <span style="font-size:12px;color:#6ad18a">HAT AÇIK · dinleniyor</span>
+      </div>
+    </div>
+    <div style="background:#171b21;border:1px solid #2a2f36;border-radius:16px;padding:16px;display:flex;align-items:center;justify-content:space-between">
+      <div><div style="font-weight:700;font-size:15px">OTO-KABUL</div><div style="font-size:12px;color:#9aa0a6">kapalı = sadece dinle + bildir</div></div>
+      <div style="width:64px;height:34px;border-radius:20px;background:#2a2f36;position:relative;flex-shrink:0"><span style="position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:50%;background:#e8eaed"></span></div>
+    </div>
+    <div style="background:#171b21;border:1px solid #2a2f36;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+      <div style="font-weight:700;font-size:15px">KABUL GECİKMESİ</div>
+      <div style="display:flex;justify-content:space-between;font-size:11px"><span style="color:#6ad18a">⚡ IŞIK HIZI</span><span style="color:#d1a06a">İNSAN HIZI 🚶</span></div>
+      <input type="range" min="0" max="3000" value="0" style="width:100%;accent-color:#6ad18a">
+      <div style="font-size:13px;color:#e8eaed">Şu an: <b>0 ms</b> <span style="color:#9aa0a6">(anında)</span></div>
+      <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid #2a2f36;padding-top:10px"><span style="font-size:12px;color:#9aa0a6">insani dağılım (+jitter)</span><span style="font-size:13px">+0 ms</span></div>
+    </div>
+    <div style="display:flex;gap:12px">
+      <div style="flex:1;background:#171b21;border:1px solid #2a2f36;border-radius:14px;padding:14px"><div style="font-size:12px;color:#9aa0a6">Bugün iş</div><div style="font-size:24px;font-weight:700">0</div></div>
+      <div style="flex:1;background:#171b21;border:1px solid #2a2f36;border-radius:14px;padding:14px"><div style="font-size:12px;color:#9aa0a6">Son kabul</div><div style="font-size:24px;font-weight:700">— ms</div></div>
+    </div>
+    <div style="display:flex;gap:12px">
+      <button type="button" style="flex:1;background:#1f6f43;color:#fff;border:none;border-radius:12px;padding:15px;font-size:15px;font-weight:700;cursor:pointer">BAŞLAT</button>
+      <button type="button" style="flex:1;background:#2a2f36;color:#9aa0a6;border:none;border-radius:12px;padding:15px;font-size:15px;font-weight:700">DURDUR</button>
+    </div>
+    <div style="flex-grow:1;background:#0b0e12;border:1px solid #2a2f36;border-radius:14px;padding:12px;font-family:'Consolas',monospace;font-size:11px;color:#cfd3d7;line-height:1.9;overflow:hidden">
+      <div style="color:#6b7076">— canlı akış —</div>
+      <div><span style="color:#6b7076">21:14:03</span> hat açık, dinleniyor</div>
+      <div><span style="color:#6b7076">21:14:03</span> oto-kabul: KAPALI</div>
+      <div><span style="color:#6b7076">21:14:05</span> gecikme: 0 ms (ışık hızı)</div>
+    </div>
+  </div>
+  </div></div>
+
+  <!-- ======================= FİLTRE ======================= -->
+  <div class="kart"><div class="etiket">4 · Filtre</div>
+  <div class="telefon">
+  <div style="width:390px;height:844px;box-sizing:border-box;background:#0f1216;color:#e8eaed;padding:28px 22px;display:flex;flex-direction:column;gap:16px;font-family:'Inter',system-ui,sans-serif">
+    <h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px">Filtre</h1>
+    <div style="font-size:12px;color:#9aa0a6;margin-top:-8px">hangi işleri otomatik alsın? boş = her bekleyen işi al.</div>
+    <div><label style="font-size:13px;color:#9aa0a6;margin-bottom:6px;display:block">En düşük ücret (₺)</label><input type="number" placeholder="örn. 1000" style="background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px;color:#e8eaed;font-size:15px;width:100%;box-sizing:border-box"></div>
+    <div><label style="font-size:13px;color:#9aa0a6;margin-bottom:6px;display:block">En uzak mesafe (m)</label><input type="number" placeholder="örn. 8000" style="background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px;color:#e8eaed;font-size:15px;width:100%;box-sizing:border-box"></div>
+    <div><label style="font-size:13px;color:#9aa0a6;margin-bottom:6px;display:block">Bölge</label><select style="background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px;color:#e8eaed;font-size:15px;width:100%;box-sizing:border-box"><option>Hepsi</option><option>Beşiktaş</option><option>Kadıköy</option><option>Şişli</option></select></div>
+    <div style="display:flex;gap:12px">
+      <div style="flex:1"><label style="font-size:13px;color:#9aa0a6;margin-bottom:6px;display:block">Enlem</label><input value="41.0616" style="background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px;color:#e8eaed;font-size:15px;width:100%;box-sizing:border-box"></div>
+      <div style="flex:1"><label style="font-size:13px;color:#9aa0a6;margin-bottom:6px;display:block">Boylam</label><input value="29.0329" style="background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px;color:#e8eaed;font-size:15px;width:100%;box-sizing:border-box"></div>
+    </div>
+    <div><label style="font-size:13px;color:#9aa0a6;margin-bottom:6px;display:block">Sunucu hattı (hub)</label><select style="background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px;color:#e8eaed;font-size:15px;width:100%;box-sizing:border-box"><option>13.81.41.8 · 7040 (aktif)</option><option>13.69.101.143 · 7040</option></select></div>
+    <div style="display:flex;align-items:center;gap:10px;background:#171b21;border:1px solid #2a2f36;border-radius:12px;padding:14px">
+      <input type="checkbox" checked style="width:20px;height:20px;accent-color:#6ad18a"><label style="font-size:14px">Sadece bekleyen (kabule açık) işler</label>
+    </div>
+    <div style="flex-grow:1"></div>
+    <button type="button" style="background:#6ad18a;color:#0f1216;border:none;border-radius:12px;padding:16px;font-size:16px;font-weight:700;cursor:pointer">KAYDET</button>
+  </div>
+  </div></div>
+
+  <!-- ======================= İSTİHBARAT ======================= -->
+  <div class="kart"><div class="etiket">5 · İstihbarat</div>
+  <div class="telefon">
+  <div style="width:390px;height:844px;box-sizing:border-box;background:#0f1216;color:#e8eaed;padding:28px 20px;display:flex;flex-direction:column;gap:16px;font-family:'Inter',system-ui,sans-serif">
+    <h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px">İstihbarat</h1>
+    <div style="font-size:12px;color:#9aa0a6;margin-top:-8px">iş düştü → biri aldı arası ölçülür. 1 sn altı = bot şüphesi.</div>
+    <div style="display:flex;gap:10px">
+      <div style="flex:1;background:#171b21;border:1px solid #2a2f36;border-radius:14px;padding:12px"><div style="font-size:11px;color:#9aa0a6">Toplam iş</div><div style="font-size:22px;font-weight:700">3</div></div>
+      <div style="flex:1;background:#171b21;border:1px solid #2a2f36;border-radius:14px;padding:12px"><div style="font-size:11px;color:#9aa0a6">Ort. kapılma</div><div style="font-size:22px;font-weight:700">2.0 sn</div></div>
+      <div style="flex:1;background:#2a1216;border:1px solid #5c1a24;border-radius:14px;padding:12px"><div style="font-size:11px;color:#e58a97">Bot şüpheli</div><div style="font-size:22px;font-weight:700;color:#ff6b81">1</div></div>
+    </div>
+    <div style="background:#171b21;border:1px solid #2a2f36;border-radius:14px;overflow:hidden;font-size:12px">
+      <div style="display:grid;grid-template-columns:52px 1fr 64px 60px;background:#1b2027;color:#9aa0a6;padding:10px 12px;font-weight:600"><span>İş No</span><span>Güzergah</span><span>Ücret</span><span>Süre</span></div>
+      <div style="display:grid;grid-template-columns:52px 1fr 64px 60px;padding:12px;border-top:1px solid #2a2f36;align-items:center"><span>19985</span><span style="color:#cfd3d7">Kuruçeşme → Bahçelievler</span><span>2.800₺</span><span style="color:#ff6b81;font-weight:700">0.3 sn</span></div>
+      <div style="padding:0 12px 10px"><span style="background:#b00020;color:#fff;font-size:10px;padding:2px 7px;border-radius:5px">BOT ŞÜPHESİ</span><span style="font-size:10px;color:#6b7076;margin-left:6px">iptal edildi (durum 50)</span></div>
+      <div style="display:grid;grid-template-columns:52px 1fr 64px 60px;padding:12px;border-top:1px solid #2a2f36;align-items:center"><span>19984</span><span style="color:#cfd3d7">Levent → Maslak</span><span>950₺</span><span>3.1 sn</span></div>
+      <div style="display:grid;grid-template-columns:52px 1fr 64px 60px;padding:12px;border-top:1px solid #2a2f36;align-items:center"><span>19983</span><span style="color:#cfd3d7">Kadıköy → Ataşehir</span><span>1.400₺</span><span>2.7 sn</span></div>
+    </div>
+    <div style="flex-grow:1"></div>
+    <div style="font-size:11px;color:#6b7076;line-height:1.7;border-top:1px solid #2a2f36;padding-top:12px">Not: Kapan valenin <b>adı</b> sistemde görünmüyor (sunucu bildirmiyor). Ölçülen şey <b>süre</b> — sürekli saliseyle kapan biri varsa bizden başka bot vardır.</div>
+  </div>
+  </div></div>
+
+</div>
+
+<footer>MotoValePro · taslak arayüz · bu sayfa statiktir (butonlar canlı değil), sadece görsel tasarım önizlemesidir.</footer>
+</body>
+</html>
